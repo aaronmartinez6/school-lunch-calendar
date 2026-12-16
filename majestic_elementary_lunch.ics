@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:lunch-2026-08-24-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:Lunch: Hawaiian Haystacks
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-08-25-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:Lunch: Walking Taco
@@ -42,14 +42,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-08-26-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Lunch: Corn Dog
 DESCRIPTION:Main Entree: Corn Dog\, Uncrustables Grape & Peanut Butter\, Sm
  all\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Strawbe
  rry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables: Ta
- tor Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
+ ter Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
   Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apple
  s\, fresh\, Watermelon\, fresh\, Sliced Apples\, package\nSides: Cheese St
  ick\, Marbled\nGrain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocola
@@ -58,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-08-27-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:Lunch: Chicken Alfredo
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-08-28-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Lunch: Chicken Sandwich
@@ -90,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-08-31-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Lunch: Mandarin Orange Chicken
@@ -106,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-01-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Lunch: Bacon Cheeseburger
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-02-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:Lunch: French Toast Sticks
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-03-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Lunch: Breaded Chicken Drumsticks
@@ -149,13 +149,13 @@ DESCRIPTION:Main Entree: Breaded Chicken Drumsticks\, Uncrustable Strawberr
  shed Potatoes\, Corn\, Whole Kernel\, Celery\, Sugar Snap Peas\, Baby Carr
  ots\, Cucumber\nFruit: Applesauce cup\, Mango Peach\, Orange\, fresh\, Hon
  eydew Melon\, Sliced Apples\, package\nDessert: Pudding\, Chocolate\, Pudd
- ing\, Vanilla\, Chocolate Chip Cookie\nSoups\, Sauces\, and Gravies: Gravy
- \, Chicken\nSides: Cheese Stick\, Marbled
+ ing\, Vanilla\, Chocolate Chip Cookie\nSoups\, Sauces\, and Gravies: BAD-G
+ ravy\, Chicken\nSides: Cheese Stick\, Marbled
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-04-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Lunch: Cheese Pizza
@@ -171,7 +171,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-08-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:Lunch: Crisp Taco
@@ -187,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-09-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:Lunch: Mini Chicken Corn Dogs
@@ -205,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-10-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:Lunch: Cheese Tortellini
@@ -221,7 +221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-11-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Lunch: Chicken Sandwich
@@ -238,7 +238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-14-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Lunch: Teriyaki Chicken
@@ -253,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-15-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Lunch: Nacho Fries\, Secondary
@@ -269,7 +269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-16-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:Lunch: Grilled Cheese Sandwich
@@ -285,7 +285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-17-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Lunch: Chicken Nuggets
@@ -300,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-18-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Lunch: Cheese Pizza
@@ -316,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-21-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Lunch: Chicken Egg Rolls
@@ -332,7 +332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-22-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:Lunch: Super Nachos
@@ -348,14 +348,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-23-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:Lunch: Hot Dog Wrap
 DESCRIPTION:Main Entree: Hot Dog Wrap\, Uncrustables Grape & Peanut Butter\
  , Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Str
  awberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables
- : Tator Tots\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\, Grape Tom
+ : Tater Tots\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\, Grape Tom
  atoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\
  , Watermelon\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marb
  led\nGrain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Co
@@ -364,7 +364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-24-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:Lunch: Sloppy Joe Sandwich
@@ -380,7 +380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-25-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:Lunch: Chicken Tenders
@@ -395,7 +395,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-28-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
 SUMMARY:Lunch: Sweet & Sour Chicken
@@ -410,7 +410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-29-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:Lunch: Triple Decker Hoagie
@@ -427,7 +427,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-09-30-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Lunch: Breakfast Sandwich
@@ -443,7 +443,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-01-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Lunch: Popcorn Chicken
@@ -459,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-02-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:Lunch: Cheese Pizza
@@ -476,7 +476,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-05-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 SUMMARY:Lunch: Hawaiian Haystacks
@@ -493,7 +493,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-06-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:Lunch: Walking Taco
@@ -510,14 +510,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-07-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Lunch: Corn Dog
 DESCRIPTION:Main Entree: Corn Dog\, Uncrustables Grape & Peanut Butter\, Sm
  all\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Strawbe
  rry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables: Ta
- tor Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
+ ter Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
   Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apple
  s\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain:
   Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
@@ -525,7 +525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-08-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Lunch: Chicken Alfredo
@@ -541,7 +541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-09-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Lunch: Chicken Sandwich
@@ -549,15 +549,15 @@ DESCRIPTION:Main Entree: Chicken Sandwich\, Spicy Chicken Sandwich\, Uncrus
  tables Grape & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut But
  ter\, Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Chees
  e Sandwich: FTrip\nVegetables: Fries\, Potato Smiles\, Garden Blend Vegeta
- bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Cucumber\nF
- ruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: 
- Tuxedo Cookie\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled\nGrai
- n: Chips\, Lay's Sour Cream and Onion
+ bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Celery\, Cu
+ cumber\nFruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\,
+  Grapes\, Green\nDessert: Tuxedo Cookie\, Chocolate Chip Cookie\nSides: Ch
+ eese Stick\, Marbled\nGrain: Chips\, Lay's Sour Cream and Onion
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-12-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Lunch: Mandarin Orange Chicken
@@ -572,7 +572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-13-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Lunch: Bacon Cheeseburger
@@ -581,14 +581,14 @@ DESCRIPTION:Main Entree: Bacon Cheeseburger\, Elementary\, Uncrustable Stra
  mall\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich:
   FTrip\nVegetables: 50/50 Fries\, Elem\, Baked Beans\, Sugar Snap Peas\, L
  ettuce\, Shredded\, Dill Pickle Chips\, Tomato\, Fresh\, Baby Carrots\, Cu
- cumber\nFruit: Fruit Cup\, Diced Peaches\, Honeydew Melon\, Sliced Apples\
- , package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, Lay's Sour Cream 
- and Onion\nDessert: Chocolate Chip Cookie
+ cumber\nFruit: Fruit Cup\, Diced Peaches\, Honeydew Melon\, Strawberries\,
+  fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain: Ch
+ ips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-14-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Lunch: French Toast Sticks
@@ -598,30 +598,30 @@ DESCRIPTION:Main Entree: French Toast Sticks\, Uncrustable Strawberry & Pea
  s: Egg\, hard boiled\, Pork Sausage Links\, Cheese Stick\, Marbled\nVegeta
  bles: Hashbrown\, Triangle Patty\, Side Salad - Elem Romaine\, Grape Tomat
  oes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\, 
- Sliced Apples\, package\nGrain: Chips\, Lay's Sour Cream and Onion\nDesser
- t: Chocolate Chip Cookie
+ Cantaloupe\, fresh\, Sliced Apples\, package\nGrain: Chips\, Lay's Sour Cr
+ eam and Onion\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-19-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Lunch: Fiesta Crunch Bowl
 DESCRIPTION:Main Entree: Fiesta Crunch Bowl\, Elementary\, Uncrustables Gra
  pe & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Smal
  l\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich
- : FTrip\nGrain: Chips\, Tostitos Scoops\, Chips\, Lay's Sour Cream and Oni
- on\nVegetables: Beans\, Black\, Corn\, Whole Kernel\, Baby Carrots\, Cucum
- ber\nFruit: Pineapple Tidbits\, Banana\, Fresh\, Sliced Apples\, package\n
- Dessert: Ice Cream Cup\, Chocolate\, Ice Cream Cup\, Strawberry\, Ice Crea
- m Cup\, Vanilla\, Chocolate Chip Cookie\nDairy and Egg Products: Cheese Bl
- end\nSides: Cheese Stick\, Marbled
+ : FTrip\nSides: Brown Rice\, Cheese Stick\, Marbled\nGrain: Chips\, Tostit
+ os Scoops\, Chips\, Lay's Sour Cream and Onion\nVegetables: Beans\, Black\
+ , Corn\, Whole Kernel\, Baby Carrots\, Cucumber\nFruit: Pineapple Tidbits\
+ , Banana\, Fresh\, Apples\, fresh\, Sliced Apples\, package\nDessert: Ice 
+ Cream Cup\, Chocolate\, Ice Cream Cup\, Strawberry\, Ice Cream Cup\, Vanil
+ la\, Chocolate Chip Cookie\nDairy and Egg Products: Cheese Blend
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-20-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:Lunch: Crisp Taco
@@ -631,13 +631,13 @@ DESCRIPTION:Main Entree: Crisp Taco\, Uncrustables Grape & Peanut Butter\,
  \, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Fries\, Waffle\, 
  Beans\, Refried\, Sugar Snap Peas\, Lettuce\, Shredded\, Tomato\, Fresh\, 
  Baby Carrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Watermelon\, f
- resh\, Sliced Apples\, package\nDairy and Egg Products: Cheese Blend\nSide
- s: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+ resh\, Banana\, Fresh\, Sliced Apples\, package\nDairy and Egg Products: C
+ heese Blend\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-21-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:Lunch: Mini Chicken Corn Dogs
@@ -645,32 +645,34 @@ DESCRIPTION:Main Entree: Mini Chicken Corn Dogs\, Uncrustables Grape & Pean
  ut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncru
  stable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\n
  Sides: Jalapeno & Cheddar Kettle Lays\, Sea Salt & Vinegar Kettle Lays\, C
- hips\, Ruffles Cheddar & Sour Cream (Baked)\, Cheese Stick\, Marbled\nVege
- tables: Baked Beans\, Side Salad - Elem Romaine\, Grape Tomatoes\, Baby Ca
- rrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\, Sliced Apples
- \, package\nGrain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate 
- Chip Cookie
+ hips\, Ruffles Cheddar & Sour Cream (Baked)\, Cheese Stick\, Marbled\nGrai
+ n: Chips\, Lay's BBQ\, Chips\, Lay's Regular\, Chips\, Lay's Sour Cream an
+ d Onion\nVegetables: Baked Beans\, Side Salad - Elem Romaine\, Grape Tomat
+ oes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\, 
+ Grapes\, Green\, Sliced Apples\, package\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-22-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:Lunch: Cheese Tortellini
 DESCRIPTION:Main Entree: Cheese Tortellini\, Beef Rosa Sauce\, Uncrustables
   Grape & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, 
- Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sand
- wich: FTrip\nGrain: Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onio
- n\nVegetables: Green Beans\, Celery\, Side Salad - Elem Romaine\, Grape To
- matoes\, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\, Strawberry\, Gra
- pes\, Green\, Sliced Apples\, package\nDessert: Pudding\, Chocolate\, Pudd
- ing\, Vanilla\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled
+ Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrustable Strawb
+ erry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: Garlic
+  Breadsticks\, Chips\, Lay's Sour Cream and Onion\nVegetables: Green Beans
+ \, Celery\, Side Salad - Elem Romaine\, Grape Tomatoes\, Baby Carrots\, Cu
+ cumber\nFruit: Applesauce Cup\, Strawberry\, Grapes\, Green\, Mandarin Ora
+ nges\, Pear\, Fresh Whole\, Sliced Apples\, package\nDessert: Pudding\, Ch
+ ocolate\, Pudding\, Vanilla\, Chocolate Chip Cookie\nSides: Cheese Stick\,
+  Marbled
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-26-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:Lunch: Teriyaki Chicken
@@ -678,14 +680,15 @@ DESCRIPTION:Main Entree: Teriyaki Chicken\, Uncrustable Strawberry & Peanut
   Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrusta
  bles Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSides: 
  Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chips\, Lay's So
- ur Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Baby Carrot
- s\nFruit: Tropical Fruit Salad\, Dole\, Strawberries\, fresh\, Sliced Appl
- es\, package\nDessert: Fortune Cookie\, Chocolate Chip Cookie
+ ur Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Celery\, Si
+ de Salad - Elem Romaine\, Baby Carrots\nFruit: Tropical Fruit Salad\, Dole
+ \, Strawberries\, fresh\, Pear\, Fresh Whole\, Sliced Apples\, package\nDe
+ ssert: Fortune Cookie\, Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-27-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Lunch: Nacho Fries
@@ -694,13 +697,14 @@ DESCRIPTION:Main Entree: Nacho Fries\, Elementary\, Uncrustable Strawberry
  Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\
  nGrain: Cinnamon Twist\, Chips\, Lay's Sour Cream and Onion\nVegetables: B
  eans\, Refried\, Sunshine Carrot Mix\, Sugar Snap Peas\, Baby Carrots\, Cu
- cumber\nFruit: Fruit Cup\, Diced Peaches\, Honeydew Melon\, Sliced Apples\
- , package\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+ cumber\nFruit: Fruit Cup\, Diced Peaches\, Honeydew Melon\, Apples\, fresh
+ \, Tropical Fruit Salad\, Dole\, Sliced Apples\, package\nSides: Cheese St
+ ick\, Marbled\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-28-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Lunch: Grilled Cheese Sandwich
@@ -711,28 +715,29 @@ DESCRIPTION:Main Entree: Grilled Cheese Sandwich\, Spicy Grilled Cheese San
  led\nGrain: Crackers\, Cheezits\, Crackers\, Spicy Buffalo Cheezit's\, Chi
  ps\, Lay's Sour Cream and Onion\nVegetables: Green Peas\, Side Salad - Ele
  m Romaine\, Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oran
- ges\, Apples\, fresh\, Sliced Apples\, package\nDessert: Chocolate Chip Co
- okie
+ ges\, Apples\, fresh\, Honeydew Melon\, Sliced Apples\, package\nDessert: 
+ Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-29-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Lunch: Chicken Nuggets
 DESCRIPTION:Main Entree: Chicken Nuggets\, Mac and Cheese\, Uncrustable Str
  awberry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, 
  Small\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich
- : FTrip\nVegetables: Corn\, Whole Kernel\, Celery\, Baby Carrots\, Cucumbe
- r\nFruit: Applesauce Cup\, Blue Raspberry\, Orange\, fresh\, Sliced Apples
- \, package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, Lay's Sour Cream
-  and Onion\nDessert: Chocolate Chip Cookie
+ : FTrip\nVegetables: Corn\, Whole Kernel\, Celery\, Sugar Snap Peas\, Baby
+  Carrots\, Cucumber\nFruit: Applesauce Cup\, Blue Raspberry\, Orange\, fre
+ sh\, Honeydew Melon\, Sliced Apples\, package\nSides: Cheese Stick\, Marbl
+ ed\nGrain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Coo
+ kie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-10-30-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Lunch: Cheese Pizza
@@ -742,13 +747,13 @@ DESCRIPTION:Main Entree: Cheese Pizza\, Pepperoni Pizza\, Uncrustable Straw
  FTrip\nGrain: Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onion\nVeg
  etables: Green Beans\, Baby Carrots\, Side Salad - Elem Romaine\, Grape To
  matoes\, Cucumber\nFruit: Fruit Cup\, Harvest Mixed Fruit\, Craisins\, Ras
- pberry lemonade\, Sliced Apples\, package\nDessert: Tuxedo Cookie\, Chocol
- ate Chip Cookie\nSides: Cheese Stick\, Marbled
+ pberry lemonade\, Sliced Apples\, package\nDessert: Tuxedo Cookie\, Cookie
+ \, Holiday Frosted\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-02-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Lunch: Chicken Egg Rolls
@@ -758,13 +763,13 @@ DESCRIPTION:Main Entree: Chicken Egg Rolls\, Uncrustables Grape & Peanut Bu
  : Ham Fried Rice\, Cheese Stick\, Marbled\nVegetables: Broccoli Normandy\,
   Cucumber\, Baby Carrots\nFruit: Pineapple Tidbits\, Banana\, Fresh\, Slic
  ed Apples\, package\nDessert: Ice Cream Bar\, Vanilla Crunch\, Ice Cream B
- ar\, Orange Dream\, Chocolate Chip Cookie\nGrain: Chips\, Lay's Sour Cream
-  and Onion
+ ar\, Orange Dream\, Ice Cream Cup\, Vanilla\, Ice Cream Cup\, Chocolate\, 
+ Chocolate Chip Cookie\nGrain: Chips\, Lay's Sour Cream and Onion
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-03-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Lunch: Super Nachos
@@ -772,29 +777,30 @@ DESCRIPTION:Main Entree: Super Nachos\, Elementary\, Uncrustables Grape & P
  eanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Un
  crustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTri
  p\nGrain: Cinnamon Churro\, Chips\, Lay's Sour Cream and Onion\nVegetables
- : Beans\, Black\, Corn\, Whole Kernel\, Sugar Snap Peas\, Baby Carrots\, C
- ucumber\nFruit: Fruit Cup\, Diced Peaches\, Kiwi\, Fresh\, Sliced Apples\,
-  package\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+ : Beans\, Black\, Corn\, Whole Kernel\, Sugar Snap Peas\, Cucumber\, Baby 
+ Carrots\nFruit: Fruit Cup\, Diced Peaches\, Kiwi\, Fresh\, Banana\, Fresh\
+ , Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nDessert: Chocola
+ te Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-04-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Lunch: Hot Dog Wrap
 DESCRIPTION:Main Entree: Hot Dog Wrap\, Uncrustables Grape & Peanut Butter\
  , Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Str
  awberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables
- : Tator Tots\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\, Grape Tom
+ : Tater Tots\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\, Grape Tom
  atoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\
- , Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, L
- ay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+ , Sliced Apples\, package\, Kiwi\, Fresh\nSides: Cheese Stick\, Marbled\nG
+ rain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-05-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Lunch: Sloppy Joe Sandwich
@@ -810,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-06-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Lunch: Chicken Tenders
@@ -818,14 +824,15 @@ DESCRIPTION:Main Entree: Chicken Tenders\, Uncrustables Grape & Peanut Butt
  er\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable 
  Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: 
  Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: 50/50 Fries\
- , Elem\, Garden Blend Vegetables\, Baby Carrots\, Cucumber\nFruit: Fruit C
- up\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: Pumpkin Choco
- late Chip Bar\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled
+ , Elem\, Garden Blend Vegetables\, Baby Carrots\, Celery\, Cucumber\nFruit
+ : Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\, Grapes\, Gre
+ en\nDessert: Pumpkin Chocolate Chip Bar\, Chocolate Chip Cookie\nSides: Ch
+ eese Stick\, Marbled
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-09-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Lunch: Sweet & Sour Chicken
@@ -834,13 +841,14 @@ DESCRIPTION:Main Entree: Sweet & Sour Chicken\, Uncrustable Strawberry & Pe
  ustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSid
  es: Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chips\, Lay'
  s Sour Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Baby Ca
- rrots\nFruit: Tropical Fruit Salad\, Dole\, Strawberries\, fresh\, Sliced 
- Apples\, package\nDessert: Fortune Cookie\, Chocolate Chip Cookie
+ rrots\nFruit: Tropical Fruit Salad\, Dole\, Strawberries\, fresh\, Banana\
+ , Fresh\, Sliced Apples\, package\nDessert: Fortune Cookie\, Chocolate Chi
+ p Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-10-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Lunch: Triple Decker Hoagie
@@ -848,16 +856,17 @@ DESCRIPTION:Main Entree: Triple Decker Hoagie\, Elementary\, Uncrustable St
  rawberry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\,
   Small\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwic
  h: FTrip\nGrain: Chips\, Lay's BBQ\, Chips\, Lay's Regular\, Chips\, Lay's
-  Sour Cream and Onion\nVegetables: Sunshine Carrot Mix\, Sugar Snap Peas\,
-  Lettuce\, Shredded\, Dill Pickle Chips\, Baby Carrots\, Cucumber\nFruit: 
- Fruit Cup\, Diced Peaches\, Honeydew Melon\, Sliced Apples\, package\nDess
- ert: Pudding\, Chocolate\, Pudding\, Vanilla\, Chocolate Chip Cookie\nSide
- s: Cheese Stick\, Marbled
+  Sour Cream and Onion\, Baked Cheetos\, Hot Limon Cheetos\nVegetables: Sun
+ shine Carrot Mix\, Sugar Snap Peas\, Lettuce\, Shredded\, Dill Pickle Chip
+ s\, Baby Carrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Honeydew M
+ elon\, Tropical Fruit Salad\, Dole\, Apples\, fresh\, Sliced Apples\, pack
+ age\nDessert: Pudding\, Chocolate\, Pudding\, Vanilla\, Chocolate Chip Coo
+ kie\nSides: Cheese Stick\, Marbled
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-11-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Lunch: Breakfast Sandwich
@@ -866,13 +875,14 @@ DESCRIPTION:Main Entree: Breakfast Sandwich\, Uncrustable Strawberry & Pean
  tables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVeget
  ables: Hashbrown\, Triangle Patty\, Green Peas\, Side Salad - Elem Romaine
  \, Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, App
- les\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrai
- n: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+ les\, fresh\, Honeydew Melon\, Sliced Apples\, package\nSides: Cheese Stic
+ k\, Marbled\nGrain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate
+  Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-12-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Lunch: Popcorn Chicken
@@ -881,29 +891,31 @@ DESCRIPTION:Main Entree: Popcorn Chicken\, Uncrustable Strawberry & Peanut
  les Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: R
  olls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Fries\, Waffl
  e\, Baked Beans\, Celery\, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\
- , Strawberry\, Orange\, fresh\, Sliced Apples\, package\nSides: Cheese Sti
- ck\, Marbled\nDessert: Chocolate Chip Cookie
+ , Strawberry\, Orange\, fresh\, Honeydew Melon\, Tangerine\, Raw\, Sliced 
+ Apples\, package\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip C
+ ookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-13-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Lunch: Cheese Pizza
 DESCRIPTION:Main Entree: Cheese Pizza\, Pepperoni Pizza\, Uncrustable Straw
  berry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Sm
  all\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: 
- FTrip\nGrain: Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onion\nVeg
- etables: Green Beans\, Baby Carrots\, Side Salad - Elem Romaine\, Grape To
- matoes\, Cucumber\nFruit: Fruit Cup\, Harvest Mixed Fruit\, Craisins\, Str
- awberry\, Sliced Apples\, package\nDessert: S'mores Cookie Bar\, Chocolate
-  Chip Cookie\nSides: Cheese Stick\, Marbled
+ FTrip\, Lucky Charms Cereal\nGrain: Garlic Breadsticks\, Chips\, Lay's Sou
+ r Cream and Onion\nVegetables: Green Beans\, Baby Carrots\, Side Salad - E
+ lem Romaine\, Grape Tomatoes\, Cucumber\nFruit: Fruit Cup\, Harvest Mixed 
+ Fruit\, Craisins\, Strawberry\, Fruit Cup\, Diced Peaches\, Sliced Apples\
+ , package\nDessert: S'mores Cookie Bar\, Chocolate Chip Cookie\nSides: Che
+ ese Stick\, Marbled
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-16-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Lunch: Hawaiian Haystacks
@@ -919,7 +931,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-17-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Lunch: Walking Taco
@@ -929,44 +941,47 @@ DESCRIPTION:Main Entree: Walking Taco\, Uncrustables Grape & Peanut Butter\
  namon Churro\, Chips\, Lay's Sour Cream and Onion\nVegetables: Beans\, Bla
  ck\, Corn\, Whole Kernel\, Sugar Snap Peas\, Lettuce\, Shredded\, Tomato\,
   Fresh\, Baby Carrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Pear\
- , Fresh Whole\, Sliced Apples\, package\nDairy and Egg Products: Cheese Bl
- end\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+ , Fresh Whole\, Banana\, Fresh\, Sliced Apples\, package\nDairy and Egg Pr
+ oducts: Cheese Blend\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Ch
+ ip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-18-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Lunch: Corn Dog
 DESCRIPTION:Main Entree: Corn Dog\, Uncrustables Grape & Peanut Butter\, Sm
  all\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Strawbe
  rry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables: Ta
- tor Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
-  Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apple
- s\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain:
-  Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+ ter Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
+  Grape Tomatoes\, Sugar Snap Peas\, Baby Carrots\, Cucumber\nFruit: Mandar
+ in Oranges\, Apples\, fresh\, Diced Peaches\, Pear\, Fresh Whole\, Sliced 
+ Apples\, package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, Lay's Sour
+  Cream and Onion\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-19-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-SUMMARY:Lunch: Turkey Breast Roast\, Sliced
-DESCRIPTION:Main Entree: Turkey Breast Roast\, Sliced\, Uncrustable Chocola
- te & Peanut Butter\, Small\, Uncrustable Strawberry & Peanut Butter\, Smal
- l\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FT
- rip\nGrain: Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: 
- Mashed Potatoes\, Green Beans\, Celery\, Baby Carrots\, Cucumber\nFruit: A
- pplesauce Cup\, Blue Raspberry\, Grapes\, Green\, Sliced Apples\, package\
- nDessert: Pumpkin Pie\, Whipped Topping\, Chocolate Chip Cookie\nSoups\, S
- auces\, and Gravies: Gravy\, Chicken\nSides: Cheese Stick\, Marbled
+SUMMARY:Lunch: Turkey Roast Gravy
+DESCRIPTION:Main Entree: Turkey Roast Gravy\, Uncrustables Grape & Peanut B
+ utter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustab
+ le Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrai
+ n: Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Mashed Po
+ tatoes\, Green Beans\, Celery\, Side Salad - Elem Romaine\, Grape Tomatoes
+ \, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\, Blue Raspberry\, Grape
+ s\, Green\, Pear\, Fresh Whole\, Sliced Apples\, package\nDessert: Pumpkin
+  Pie\, Whipped Topping\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marb
+ led
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-20-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Lunch: Chicken Sandwich
@@ -975,14 +990,14 @@ DESCRIPTION:Main Entree: Chicken Sandwich\, Spicy Chicken Sandwich\, Uncrus
  ter\, Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Chees
  e Sandwich: FTrip\nVegetables: Fries\, Potato Smiles\, Garden Blend Vegeta
  bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Cucumber\nF
- ruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: 
- Tuxedo Cookie\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled\nGrai
- n: Chips\, Lay's Sour Cream and Onion
+ ruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\, Grapes\,
+  Green\nDessert: Tuxedo Cookie\, Chocolate Chip Cookie\nSides: Cheese Stic
+ k\, Marbled\nGrain: Chips\, Lay's Sour Cream and Onion
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-23-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Lunch: Mandarin Orange Chicken
@@ -990,30 +1005,32 @@ DESCRIPTION:Main Entree: Mandarin Orange Chicken\, Uncrustable Strawberry &
   Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, U
  ncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\n
  Sides: Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chips\, L
- ay's Sour Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Baby
-  Carrots\nFruit: Tropical Fruit Salad\, Dole\, Banana\, Fresh\, Sliced App
- les\, package\nDessert: Fortune Cookie\, Chocolate Chip Cookie
+ ay's Sour Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Grap
+ e Tomatoes\, Baby Carrots\nFruit: Tropical Fruit Salad\, Dole\, Banana\, F
+ resh\, Sliced Apples\, package\nDessert: Fortune Cookie\, Chocolate Chip C
+ ookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-24-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Lunch: Bacon Cheeseburger
 DESCRIPTION:Main Entree: Bacon Cheeseburger\, Elementary\, Uncrustable Stra
  wberry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, S
  mall\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich:
-  FTrip\nVegetables: 50/50 Fries\, Elem\, Baked Beans\, Sugar Snap Peas\, L
- ettuce\, Shredded\, Dill Pickle Chips\, Tomato\, Fresh\, Baby Carrots\, Cu
- cumber\nFruit: Fruit Cup\, Diced Peaches\, Plum\, Fresh\, Sliced Apples\, 
- package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, Lay's Sour Cream an
- d Onion\nDessert: Chocolate Chip Cookie
+  FTrip\nGrain: Baked Cheetos\, Chips\, Lay's Sour Cream and Onion\nVegetab
+ les: 50/50 Fries\, Elem\, Baked Beans\, Sugar Snap Peas\, Lettuce\, Shredd
+ ed\, Dill Pickle Chips\, Tomato\, Fresh\, Celery\, Baby Carrots\, Cucumber
+ \nFruit: Fruit Cup\, Diced Peaches\, Plum\, Fresh\, Sliced Apples\, packag
+ e\, Apples\, fresh\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip
+  Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-11-30-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Lunch: Fiesta Crunch Bowl
@@ -1023,14 +1040,14 @@ DESCRIPTION:Main Entree: Fiesta Crunch Bowl\, Elementary\, Uncrustables Gra
  : FTrip\nSides: Brown Rice\, Cheese Stick\, Marbled\nGrain: Chips\, Tostit
  os Scoops\, Chips\, Lay's Sour Cream and Onion\nVegetables: Beans\, Black\
  , Corn\, Whole Kernel\, Baby Carrots\, Cucumber\nFruit: Pineapple Tidbits\
- , Banana\, Fresh\, Sliced Apples\, package\nDessert: Ice Cream Cup\, Choco
- late\, Ice Cream Cup\, Vanilla\, Chocolate Chip Cookie\nDairy and Egg Prod
- ucts: Cheese Blend
+ , Banana\, Fresh\, Apples\, fresh\, Sliced Apples\, package\nDessert: Ice 
+ Cream Cup\, Chocolate\, Ice Cream Cup\, Vanilla\, Chocolate Chip Cookie\nD
+ airy and Egg Products: Cheese Blend
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-01-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Lunch: Crisp Taco
@@ -1040,13 +1057,14 @@ DESCRIPTION:Main Entree: Crisp Taco\, Uncrustables Grape & Peanut Butter\,
  \, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Fries\, Waffle\, 
  Beans\, Refried\, Sugar Snap Peas\, Lettuce\, Shredded\, Tomato\, Fresh\, 
  Baby Carrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Kiwi\, Fresh\,
-  Sliced Apples\, package\nDairy and Egg Products: Cheese Blend\nSides: Che
- ese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+  Orange\, fresh\, Pineapple Tidbits\, Sliced Apples\, package\nDairy and E
+ gg Products: Cheese Blend\nSides: Cheese Stick\, Marbled\nDessert: Chocola
+ te Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-02-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Lunch: Mini Chicken Corn Dogs
@@ -1056,14 +1074,14 @@ DESCRIPTION:Main Entree: Mini Chicken Corn Dogs\, Uncrustables Grape & Pean
  Sides: Jalapeno & Cheddar Kettle Lays\, Sea Salt & Vinegar Kettle Lays\, C
  hips\, Ruffles Cheddar & Sour Cream (Baked)\, Cheese Stick\, Marbled\nVege
  tables: Baked Beans\, Side Salad - Elem Romaine\, Grape Tomatoes\, Baby Ca
- rrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\, Sliced Apples
- \, package\nGrain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate 
- Chip Cookie
+ rrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\, Craisins\, St
+ rawberry\, Sliced Apples\, package\nGrain: Chips\, Lay's Sour Cream and On
+ ion\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-03-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Lunch: Cheese Tortellini
@@ -1079,7 +1097,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-04-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Lunch: Chicken Sandwich
@@ -1087,15 +1105,16 @@ DESCRIPTION:Main Entree: Chicken Sandwich\, Spicy Chicken Sandwich\, Uncrus
  tables Grape & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut But
  ter\, Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Chees
  e Sandwich: FTrip\nVegetables: Fries\, Potato Smiles\, Garden Blend Vegeta
- bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Cucumber\nF
- ruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: 
+ bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Sugar Snap 
+ Peas\, Cucumber\nFruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, 
+ package\, Kiwi\, Fresh\, Craisins\, Strawberry\, Grapes\, Green\nDessert: 
  S'mores Cookie Bar\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled\
  nGrain: Chips\, Lay's Sour Cream and Onion
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-07-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Lunch: Teriyaki Chicken
@@ -1103,14 +1122,15 @@ DESCRIPTION:Main Entree: Teriyaki Chicken\, Uncrustable Strawberry & Peanut
   Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrusta
  bles Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSides: 
  Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chips\, Lay's So
- ur Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Baby Carrot
- s\nFruit: Tropical Fruit Salad\, Dole\, Banana\, Fresh\, Sliced Apples\, p
- ackage\nDessert: Fortune Cookie\, Chocolate Chip Cookie
+ ur Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Sugar Snap 
+ Peas\, Baby Carrots\nFruit: Tropical Fruit Salad\, Dole\, Banana\, Fresh\,
+  Apples\, fresh\, Kiwi\, Fresh\, Sliced Apples\, package\nDessert: Fortune
+  Cookie\, Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-08-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Lunch: Nacho Fries
@@ -1119,13 +1139,14 @@ DESCRIPTION:Main Entree: Nacho Fries\, Elementary\, Uncrustable Strawberry
  Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\
  nGrain: Cinnamon Twist\, Chips\, Lay's Sour Cream and Onion\nVegetables: B
  eans\, Refried\, Sunshine Carrot Mix\, Sugar Snap Peas\, Baby Carrots\, Cu
- cumber\nFruit: Fruit Cup\, Diced Peaches\, Plum\, Fresh\, Sliced Apples\, 
- package\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+ cumber\nFruit: Fruit Cup\, Diced Peaches\, Plum\, Fresh\, Tropical Fruit S
+ alad\, Dole\, Apples\, fresh\, Sliced Apples\, package\nSides: Cheese Stic
+ k\, Marbled\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-09-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Lunch: Grilled Cheese Sandwich
@@ -1136,13 +1157,13 @@ DESCRIPTION:Main Entree: Grilled Cheese Sandwich\, Spicy Grilled Cheese San
  led\nGrain: Crackers\, Cheezits\, Crackers\, Spicy Buffalo Cheezit's\, Chi
  ps\, Lay's Sour Cream and Onion\nVegetables: Green Peas\, Side Salad - Ele
  m Romaine\, Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oran
- ges\, Apples\, fresh\, Sliced Apples\, package\nDessert: Chocolate Chip Co
- okie
+ ges\, Apples\, fresh\, Pear\, Fresh Whole\, Diced Peaches\, Sliced Apples\
+ , package\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-10-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Lunch: Chicken Nuggets
@@ -1157,9 +1178,453 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lunch-2026-12-11-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
+DTSTAMP:20261216T001328Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
+SUMMARY:Lunch: Cheese Pizza
+DESCRIPTION:Main Entree: Cheese Pizza\, Pepperoni Pizza\, Uncrustable Straw
+ berry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Sm
+ all\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: 
+ FTrip\nGrain: Garlic Breadsticks\, Cinnamon Twist\, Chips\, Lay's Sour Cre
+ am and Onion\nVegetables: Green Beans\, Baby Carrots\, Side Salad - Elem R
+ omaine\, Grape Tomatoes\, Cucumber\nFruit: Fruit Cup\, Harvest Mixed Fruit
+ \, Craisins\, Raspberry lemonade\, Pear\, Fresh Whole\, Sliced Apples\, pa
+ ckage\nDessert: Tuxedo Cookie\, Cookie\, Holiday Frosted\, Chocolate Chip 
+ Cookie\nSides: Cheese Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2026-12-14-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Lunch: Chicken Egg Rolls
+DESCRIPTION:Main Entree: Chicken Egg Rolls\, Uncrustables Grape & Peanut Bu
+ tter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustabl
+ e Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSides
+ : Ham Fried Rice\, Cheese Stick\, Marbled\nVegetables: Broccoli Normandy\,
+  Cucumber\, Baby Carrots\nFruit: Pineapple Tidbits\, Banana\, Fresh\, Appl
+ es\, fresh\, Sliced Apples\, package\nDessert: Ice Cream Bar\, Vanilla Cru
+ nch\, Chocolate Chip Cookie\nGrain: Chips\, Lay's Sour Cream and Onion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2026-12-15-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Lunch: Super Nachos
+DESCRIPTION:Main Entree: Super Nachos\, Elementary\, Uncrustables Grape & P
+ eanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Un
+ crustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTri
+ p\nGrain: Cinnamon Churro\, Chips\, Lay's Sour Cream and Onion\nVegetables
+ : Beans\, Black\, Corn\, Whole Kernel\, Sugar Snap Peas\, Celery\, Baby Ca
+ rrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Kiwi\, Fresh\, Pineap
+ ple Tidbits\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nDess
+ ert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2026-12-16-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Lunch: Hot Dog Wrap
+DESCRIPTION:Main Entree: Hot Dog Wrap\, Uncrustables Grape & Peanut Butter\
+ , Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Str
+ awberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables
+ : Tater Tots\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\, Grape Tom
+ atoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\
+ , Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, L
+ ay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2026-12-17-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Lunch: Turkey Breast Roast\, Sliced
+DESCRIPTION:Main Entree: Turkey Breast Roast\, Sliced\, Uncrustables Grape 
+ & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\,
+  Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: F
+ Trip\nGrain: Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables:
+  Mashed Potatoes\, Green Beans\, Celery\, Side Salad - Elem Romaine\, Grap
+ e Tomatoes\, Baby Carrots\, Cucumber\nFruit: Applesauce cup\, Mango Peach\
+ , Grapes\, Green\, Sliced Apples\, package\nDessert: Pumpkin Pie\, Whipped
+  Topping\, Chocolate Chip Cookie\nSoups\, Sauces\, and Gravies: Gravy\, Tu
+ rkey\nSides: Cheese Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2026-12-18-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Lunch: Chicken Tenders
+DESCRIPTION:Main Entree: Chicken Tenders\, Uncrustables Grape & Peanut Butt
+ er\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable 
+ Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: 
+ Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: 50/50 Fries\
+ , Elem\, Garden Blend Vegetables\, Baby Carrots\, Cucumber\nFruit: Fruit C
+ up\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: Pumpkin Choco
+ late Chip Bar\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-04-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Lunch: Sweet & Sour Chicken
+DESCRIPTION:Main Entree: Sweet & Sour Chicken\, Uncrustable Strawberry & Pe
+ anut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncr
+ ustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSid
+ es: Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chips\, Lay'
+ s Sour Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Baby Ca
+ rrots\nFruit: Tropical Fruit Salad\, Dole\, Banana\, Fresh\, Sliced Apples
+ \, package\nDessert: Fortune Cookie\, Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-05-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Lunch: Taco Soup-Revised
+DESCRIPTION:Main Entree: Taco Soup-Revised\, Uncrustable Strawberry & Peanu
+ t Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrust
+ ables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain:
+  Chips\, Tostitos Scoops\, Chips\, Lay's Sour Cream and Onion\nVegetables:
+  Sunshine Carrot Mix\, Sugar Snap Peas\, Baby Carrots\, Cucumber\nFruit: F
+ ruit Cup\, Diced Peaches\, Plum\, Fresh\, Sliced Apples\, package\nDessert
+ : Pudding\, Chocolate\, Pudding\, Vanilla\, Chocolate Chip Cookie\nDairy a
+ nd Egg Products: Cheese Blend\nSides: Cheese Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-06-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Lunch: Breakfast Sandwich
+DESCRIPTION:Main Entree: Breakfast Sandwich\, Uncrustable Strawberry & Pean
+ ut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrus
+ tables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVeget
+ ables: Hashbrown\, Triangle Patty\, Green Peas\, Side Salad - Elem Romaine
+ \, Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, App
+ les\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrai
+ n: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-07-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Lunch: Popcorn Chicken
+DESCRIPTION:Main Entree: Popcorn Chicken\, Uncrustable Strawberry & Peanut 
+ Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrustab
+ les Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: R
+ olls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Fries\, Waffl
+ e\, Baked Beans\, Celery\, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\
+ , Strawberry\, Orange\, fresh\, Sliced Apples\, package\nSides: Cheese Sti
+ ck\, Marbled\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-11-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Lunch: Hawaiian Haystacks
+DESCRIPTION:Main Entree: Hawaiian Haystacks\, Uncrustables Grape & Peanut B
+ utter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustab
+ le Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSide
+ s: Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chow Mein Noo
+ dles\, Chips\, Lay's Sour Cream and Onion\nVegetables: Green Peas\, Cucumb
+ er\, Baby Carrots\nFruit: Pineapple Tidbits\, Banana\, Fresh\, Sliced Appl
+ es\, package\nDessert: Ice Cream Cup\, Chocolate\, Ice Cream Cup\, Vanilla
+ \, Chocolate Chip Cookie\nDairy and Egg Products: Cheese Blend
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-12-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Lunch: Walking Taco
+DESCRIPTION:Main Entree: Walking Taco\, Uncrustables Grape & Peanut Butter\
+ , Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Str
+ awberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: Cin
+ namon Churro\, Chips\, Lay's Sour Cream and Onion\nVegetables: Beans\, Bla
+ ck\, Corn\, Whole Kernel\, Celery\, Lettuce\, Shredded\, Tomato\, Fresh\, 
+ Baby Carrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Pear\, Fresh W
+ hole\, Sliced Apples\, package\nDairy and Egg Products: Cheese Blend\nSide
+ s: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-13-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lunch: Corn Dog
+DESCRIPTION:Main Entree: Corn Dog\, Uncrustables Grape & Peanut Butter\, Sm
+ all\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Strawbe
+ rry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables: Ta
+ ter Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
+  Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apple
+ s\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain:
+  Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-14-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Lunch: Chicken Alfredo
+DESCRIPTION:Main Entree: Chicken Alfredo\, Uncrustables Grape & Peanut Butt
+ er\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable 
+ Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: 
+ Penne Pasta\, Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onion\nVeg
+ etables: Green Beans\, Celery\, Side Salad - Elem Romaine\, Grape Tomatoes
+ \, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\, Blue Raspberry\, Grape
+ s\, Green\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nDesser
+ t: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-15-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Lunch: Chicken Sandwich
+DESCRIPTION:Main Entree: Chicken Sandwich\, Spicy Chicken Sandwich\, Uncrus
+ tables Grape & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut But
+ ter\, Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Chees
+ e Sandwich: FTrip\nVegetables: Fries\, Potato Smiles\, Garden Blend Vegeta
+ bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Cucumber\nF
+ ruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: 
+ Tuxedo Cookie\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled\nGrai
+ n: Chips\, Lay's Sour Cream and Onion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-19-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Lunch: Bacon Cheeseburger
+DESCRIPTION:Main Entree: Bacon Cheeseburger\, Elementary\, Uncrustable Stra
+ wberry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, S
+ mall\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich:
+  FTrip\nVegetables: 50/50 Fries\, Elem\, Baked Beans\, Celery\, Lettuce\, 
+ Shredded\, Dill Pickle Chips\, Tomato\, Fresh\, Baby Carrots\, Cucumber\nF
+ ruit: Fruit Cup\, Diced Peaches\, Craisins\, Raspberry lemonade\, Sliced A
+ pples\, package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, Lay's Sour 
+ Cream and Onion\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-20-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Lunch: French Toast Sticks
+DESCRIPTION:Main Entree: French Toast Sticks\, Uncrustable Strawberry & Pea
+ nut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncru
+ stables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSide
+ s: Egg\, hard boiled\, Pork Sausage Links\, Cheese Stick\, Marbled\nVegeta
+ bles: Hashbrown\, Triangle Patty\, Side Salad - Elem Romaine\, Grape Tomat
+ oes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\, 
+ Sliced Apples\, package\nGrain: Chips\, Lay's Sour Cream and Onion\nDesser
+ t: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-21-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Lunch: Breaded Chicken Drumsticks
+DESCRIPTION:Main Entree: Breaded Chicken Drumsticks\, Uncrustable Strawberr
+ y & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\
+ , Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTri
+ p\nGrain: Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Ma
+ shed Potatoes\, Corn\, Whole Kernel\, Celery\, Baby Carrots\, Cucumber\nFr
+ uit: Applesauce cup\, Mango Peach\, Orange\, fresh\, Sliced Apples\, packa
+ ge\nDessert: Pudding\, Chocolate\, Pudding\, Vanilla\, Chocolate Chip Cook
+ ie\nSoups\, Sauces\, and Gravies: BAD-Gravy\, Chicken\nSides: Cheese Stick
+ \, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-22-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lunch: Cheese Pizza
+DESCRIPTION:Main Entree: Cheese Pizza\, Pepperoni Pizza\, Uncrustable Straw
+ berry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Sm
+ all\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: 
+ FTrip\nGrain: Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onion\nVeg
+ etables: Green Beans\, Baby Carrots\, Side Salad - Elem Romaine\, Grape To
+ matoes\, Cucumber\nFruit: Fruit Cup\, Harvest Mixed Fruit\, Craisins\, Che
+ rry\, Sliced Apples\, package\nDessert: Chocolate Chip Cookie\nSides: Chee
+ se Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-25-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Lunch: Fiesta Crunch Bowl
+DESCRIPTION:Main Entree: Fiesta Crunch Bowl\, Elementary\, Uncrustables Gra
+ pe & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Smal
+ l\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich
+ : FTrip\nSides: Brown Rice\, Cheese Stick\, Marbled\nGrain: Chips\, Tostit
+ os Scoops\, Chips\, Lay's Sour Cream and Onion\nVegetables: Beans\, Black\
+ , Corn\, Whole Kernel\, Baby Carrots\, Cucumber\nFruit: Pineapple Tidbits\
+ , Banana\, Fresh\, Sliced Apples\, package\nDessert: Ice Cream Cup\, Choco
+ late\, Ice Cream Cup\, Vanilla\, Chocolate Chip Cookie\nDairy and Egg Prod
+ ucts: Cheese Blend
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-26-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Lunch: Crisp Taco
+DESCRIPTION:Main Entree: Crisp Taco\, Uncrustables Grape & Peanut Butter\, 
+ Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Straw
+ berry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: Rolls
+ \, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Fries\, Waffle\, 
+ Beans\, Refried\, Sugar Snap Peas\, Lettuce\, Shredded\, Tomato\, Fresh\, 
+ Baby Carrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Kiwi\, Fresh\,
+  Sliced Apples\, package\nDairy and Egg Products: Cheese Blend\nSides: Che
+ ese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-27-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Lunch: Mini Chicken Corn Dogs
+DESCRIPTION:Main Entree: Mini Chicken Corn Dogs\, Uncrustables Grape & Pean
+ ut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncru
+ stable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\n
+ Sides: Jalapeno & Cheddar Kettle Lays\, Sea Salt & Vinegar Kettle Lays\, C
+ hips\, Ruffles Cheddar & Sour Cream (Baked)\, Cheese Stick\, Marbled\nVege
+ tables: Baked Beans\, Side Salad - Elem Romaine\, Grape Tomatoes\, Baby Ca
+ rrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\, Sliced Apples
+ \, package\nGrain: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate 
+ Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-28-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Lunch: Cheese Tortellini
+DESCRIPTION:Main Entree: Cheese Tortellini\, Beef Rosa Sauce\, Uncrustables
+  Grape & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, 
+ Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sand
+ wich: FTrip\nGrain: Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onio
+ n\nVegetables: Green Beans\, Celery\, Side Salad - Elem Romaine\, Grape To
+ matoes\, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\, Strawberry\, Gra
+ pes\, Green\, Sliced Apples\, package\nDessert: Pudding\, Chocolate\, Pudd
+ ing\, Vanilla\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-01-29-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Lunch: Chicken Sandwich
+DESCRIPTION:Main Entree: Chicken Sandwich\, Spicy Chicken Sandwich\, Uncrus
+ tables Grape & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut But
+ ter\, Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Chees
+ e Sandwich: FTrip\nVegetables: Fries\, Potato Smiles\, Garden Blend Vegeta
+ bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Cucumber\nF
+ ruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: 
+ S'mores Cookie Bar\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled\
+ nGrain: Chips\, Lay's Sour Cream and Onion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-01-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Lunch: Teriyaki Chicken
+DESCRIPTION:Main Entree: Teriyaki Chicken\, Uncrustable Strawberry & Peanut
+  Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrusta
+ bles Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSides: 
+ Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chips\, Lay's So
+ ur Cream and Onion\nVegetables: Broccoli Normandy\, Cucumber\, Baby Carrot
+ s\nFruit: Tropical Fruit Salad\, Dole\, Banana\, Fresh\, Sliced Apples\, p
+ ackage\nDessert: Fortune Cookie\, Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-02-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Lunch: Nacho Fries
+DESCRIPTION:Main Entree: Nacho Fries\, Elementary\, Uncrustable Strawberry 
+ & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, 
+ Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\
+ nGrain: Cinnamon Twist\, Chips\, Lay's Sour Cream and Onion\nVegetables: B
+ eans\, Refried\, Sunshine Carrot Mix\, Celery\, Baby Carrots\, Cucumber\nF
+ ruit: Fruit Cup\, Diced Peaches\, Craisins\, Strawberry\, Sliced Apples\, 
+ package\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-03-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Lunch: Grilled Cheese Sandwich
+DESCRIPTION:Main Entree: Grilled Cheese Sandwich\, Spicy Grilled Cheese San
+ dwich\, Uncrustables Grape & Peanut Butter\, Small\, Uncrustable Chocolate
+  & Peanut Butter\, Small\, Uncrustable Strawberry & Peanut Butter\, Small\
+ , Ham & Cheese Sandwich: FTrip\nSides: Soup\, Tomato\, Cheese Stick\, Marb
+ led\nGrain: Crackers\, Cheezits\, Crackers\, Spicy Buffalo Cheezit's\, Chi
+ ps\, Lay's Sour Cream and Onion\nVegetables: Green Peas\, Side Salad - Ele
+ m Romaine\, Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oran
+ ges\, Apples\, fresh\, Sliced Apples\, package\nDessert: Chocolate Chip Co
+ okie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-04-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Lunch: Chicken Nuggets
+DESCRIPTION:Main Entree: Chicken Nuggets\, Mac and Cheese\, Uncrustable Str
+ awberry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, 
+ Small\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich
+ : FTrip\nVegetables: Corn\, Whole Kernel\, Celery\, Baby Carrots\, Cucumbe
+ r\nFruit: Applesauce Cup\, Blue Raspberry\, Orange\, fresh\, Sliced Apples
+ \, package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, Lay's Sour Cream
+  and Onion\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-05-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
 SUMMARY:Lunch: Cheese Pizza
 DESCRIPTION:Main Entree: Cheese Pizza\, Pepperoni Pizza\, Uncrustable Straw
  berry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Sm
@@ -1172,10 +1637,10 @@ DESCRIPTION:Main Entree: Cheese Pizza\, Pepperoni Pizza\, Uncrustable Straw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lunch-2026-12-14-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:lunch-2027-02-08-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
 SUMMARY:Lunch: Chicken Egg Rolls
 DESCRIPTION:Main Entree: Chicken Egg Rolls\, Uncrustables Grape & Peanut Bu
  tter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustabl
@@ -1187,65 +1652,187 @@ DESCRIPTION:Main Entree: Chicken Egg Rolls\, Uncrustables Grape & Peanut Bu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lunch-2026-12-15-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+UID:lunch-2027-02-09-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
 SUMMARY:Lunch: Super Nachos
 DESCRIPTION:Main Entree: Super Nachos\, Elementary\, Uncrustables Grape & P
  eanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Un
  crustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTri
  p\nGrain: Cinnamon Churro\, Chips\, Lay's Sour Cream and Onion\nVegetables
- : Beans\, Black\, Corn\, Whole Kernel\, Sugar Snap Peas\, Baby Carrots\, C
- ucumber\nFruit: Fruit Cup\, Diced Peaches\, Kiwi\, Fresh\, Sliced Apples\,
-  package\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+ : Beans\, Black\, Corn\, Whole Kernel\, Celery\, Baby Carrots\, Cucumber\n
+ Fruit: Fruit Cup\, Diced Peaches\, Kiwi\, Fresh\, Sliced Apples\, package\
+ nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lunch-2026-12-16-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+UID:lunch-2027-02-10-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
 SUMMARY:Lunch: Hot Dog Wrap
 DESCRIPTION:Main Entree: Hot Dog Wrap\, Uncrustables Grape & Peanut Butter\
  , Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Str
  awberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables
- : Tator Tots\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\, Grape Tom
+ : Tater Tots\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\, Grape Tom
  atoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apples\, fresh\
  , Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain: Chips\, L
  ay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lunch-2026-12-17-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Lunch: Turkey Breast Roast\, Sliced
-DESCRIPTION:Main Entree: Turkey Breast Roast\, Sliced\, Uncrustables Grape 
- & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\,
-  Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: F
- Trip\nGrain: Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables:
-  Mashed Potatoes\, Green Beans\, Celery\, Side Salad - Elem Romaine\, Grap
- e Tomatoes\, Baby Carrots\, Cucumber\nFruit: Applesauce cup\, Mango Peach\
- , Grapes\, Green\, Sliced Apples\, package\nDessert: Pumpkin Pie\, Whipped
-  Topping\, Chocolate Chip Cookie\nSoups\, Sauces\, and Gravies: Gravy\, Ch
- icken\nSides: Cheese Stick\, Marbled
+UID:lunch-2027-02-11-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Lunch: Uncrustables Grape & Peanut Butter
+DESCRIPTION:Main Entree: Uncrustables Grape & Peanut Butter\, Small\, Uncru
+ stable Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\n
+ Sides: Cheese Stick\, Marbled\nGrain: Chips\, Lay's Sour Cream and Onion\n
+ Vegetables: Baby Carrots\, Cucumber\nFruit: Sliced Apples\, package\nDesse
+ rt: Chocolate Chip Cookie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lunch-2026-12-18-4a625646@school-lunch-feed
-DTSTAMP:20261007T045250Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Lunch: Chicken Tenders
-DESCRIPTION:Main Entree: Chicken Tenders\, Uncrustables Grape & Peanut Butt
+UID:lunch-2027-02-16-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Lunch: Taco Soup-Revised
+DESCRIPTION:Main Entree: Taco Soup-Revised\, Uncrustable Strawberry & Peanu
+ t Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrust
+ ables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain:
+  Chips\, Tostitos Scoops\, Chips\, Lay's Sour Cream and Onion\nVegetables:
+  Sunshine Carrot Mix\, Celery\, Baby Carrots\, Cucumber\nFruit: Fruit Cup\
+ , Diced Peaches\, Craisins\, Raspberry lemonade\, Sliced Apples\, package\
+ nDessert: Pudding\, Chocolate\, Pudding\, Vanilla\, Chocolate Chip Cookie\
+ nDairy and Egg Products: Cheese Blend\nSides: Cheese Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-17-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Lunch: Breakfast Sandwich
+DESCRIPTION:Main Entree: Breakfast Sandwich\, Uncrustable Strawberry & Pean
+ ut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrus
+ tables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVeget
+ ables: Hashbrown\, Triangle Patty\, Green Peas\, Side Salad - Elem Romaine
+ \, Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, App
+ les\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrai
+ n: Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-18-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Lunch: Popcorn Chicken
+DESCRIPTION:Main Entree: Popcorn Chicken\, Uncrustable Strawberry & Peanut 
+ Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Small\, Uncrustab
+ les Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: R
+ olls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: Fries\, Waffl
+ e\, Baked Beans\, Celery\, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\
+ , Strawberry\, Orange\, fresh\, Sliced Apples\, package\nSides: Cheese Sti
+ ck\, Marbled\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-19-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Lunch: Cheese Pizza
+DESCRIPTION:Main Entree: Cheese Pizza\, Pepperoni Pizza\, Uncrustable Straw
+ berry & Peanut Butter\, Small\, Uncrustable Chocolate & Peanut Butter\, Sm
+ all\, Uncrustables Grape & Peanut Butter\, Small\, Ham & Cheese Sandwich: 
+ FTrip\nGrain: Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onion\nVeg
+ etables: Green Beans\, Baby Carrots\, Side Salad - Elem Romaine\, Grape To
+ matoes\, Cucumber\nFruit: Fruit Cup\, Harvest Mixed Fruit\, Craisins\, Str
+ awberry\, Sliced Apples\, package\nDessert: S'mores Cookie Bar\, Chocolate
+  Chip Cookie\nSides: Cheese Stick\, Marbled
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-22-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Lunch: Hawaiian Haystacks
+DESCRIPTION:Main Entree: Hawaiian Haystacks\, Uncrustables Grape & Peanut B
+ utter\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustab
+ le Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nSide
+ s: Brown Rice\, Cheese Stick\, Marbled\nGrain: Rolls\, 2oz\, Chow Mein Noo
+ dles\, Chips\, Lay's Sour Cream and Onion\nVegetables: Green Peas\, Cucumb
+ er\, Baby Carrots\nFruit: Pineapple Tidbits\, Banana\, Fresh\, Sliced Appl
+ es\, package\nDessert: Ice Cream Cup\, Chocolate\, Ice Cream Cup\, Vanilla
+ \, Chocolate Chip Cookie\nDairy and Egg Products: Cheese Blend
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-23-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Lunch: Walking Taco
+DESCRIPTION:Main Entree: Walking Taco\, Uncrustables Grape & Peanut Butter\
+ , Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Str
+ awberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: Cin
+ namon Churro\, Chips\, Lay's Sour Cream and Onion\nVegetables: Beans\, Bla
+ ck\, Corn\, Whole Kernel\, Sugar Snap Peas\, Lettuce\, Shredded\, Tomato\,
+  Fresh\, Baby Carrots\, Cucumber\nFruit: Fruit Cup\, Diced Peaches\, Pear\
+ , Fresh Whole\, Sliced Apples\, package\nDairy and Egg Products: Cheese Bl
+ end\nSides: Cheese Stick\, Marbled\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-24-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Lunch: Corn Dog
+DESCRIPTION:Main Entree: Corn Dog\, Uncrustables Grape & Peanut Butter\, Sm
+ all\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable Strawbe
+ rry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nVegetables: Ta
+ ter Tots\, Baked Beans\, Sunshine Carrot Mix\, Side Salad - Elem Romaine\,
+  Grape Tomatoes\, Baby Carrots\, Cucumber\nFruit: Mandarin Oranges\, Apple
+ s\, fresh\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nGrain:
+  Chips\, Lay's Sour Cream and Onion\nDessert: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-25-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Lunch: Chicken Alfredo
+DESCRIPTION:Main Entree: Chicken Alfredo\, Uncrustables Grape & Peanut Butt
  er\, Small\, Uncrustables Raspberry & Peanut Butter\, Small\, Uncrustable 
  Strawberry & Peanut Butter\, Small\, Ham & Cheese Sandwich: FTrip\nGrain: 
- Rolls\, 2oz\, Chips\, Lay's Sour Cream and Onion\nVegetables: 50/50 Fries\
- , Elem\, Garden Blend Vegetables\, Baby Carrots\, Cucumber\nFruit: Fruit C
- up\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: Pumpkin Choco
- late Chip Bar\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled
+ Penne Pasta\, Garlic Breadsticks\, Chips\, Lay's Sour Cream and Onion\nVeg
+ etables: Green Beans\, Celery\, Side Salad - Elem Romaine\, Grape Tomatoes
+ \, Baby Carrots\, Cucumber\nFruit: Applesauce Cup\, Blue Raspberry\, Grape
+ s\, Green\, Sliced Apples\, package\nSides: Cheese Stick\, Marbled\nDesser
+ t: Chocolate Chip Cookie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-2027-02-26-4a625646@school-lunch-feed
+DTSTAMP:20261216T001328Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Lunch: Chicken Sandwich
+DESCRIPTION:Main Entree: Chicken Sandwich\, Spicy Chicken Sandwich\, Uncrus
+ tables Grape & Peanut Butter\, Small\, Uncrustables Raspberry & Peanut But
+ ter\, Small\, Uncrustable Strawberry & Peanut Butter\, Small\, Ham & Chees
+ e Sandwich: FTrip\nVegetables: Fries\, Potato Smiles\, Garden Blend Vegeta
+ bles\, Baby Carrots\, Lettuce\, Shredded\, Dill Pickle Chips\, Cucumber\nF
+ ruit: Fruit Cup\, Harvest Mixed Fruit\, Sliced Apples\, package\nDessert: 
+ Tuxedo Cookie\, Chocolate Chip Cookie\nSides: Cheese Stick\, Marbled\nGrai
+ n: Chips\, Lay's Sour Cream and Onion
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
